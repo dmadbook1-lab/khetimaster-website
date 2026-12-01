@@ -21,4 +21,4 @@ jobs:
           echo "$KEY" > ~/.ssh/id
           chmod 600 ~/.ssh/id
           echo "$KNOWN" > ~/.ssh/known_hosts
-          ssh -i ~/.ssh/id -o IdentitiesOnly=yes root@"$HOST" admin
+          ssh -i ~/.ssh/id -o IdentitiesOnly=yes root@"$HOST" website
