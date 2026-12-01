@@ -1,0 +1,61 @@
+export const PLAY_STORE = "#download";
+
+export const services = [
+  {
+    id: "labour",
+    name: "Labour",
+    marathi: "मजूर नेमा",
+    tagline: "Skilled & unskilled labour. Anytime, anywhere.",
+    desc: "Book verified farm workers for sowing, weeding, spraying, harvesting and more. Transparent daily rates, no middlemen.",
+    banner: "/img/banner-labour.png",
+    phone: "/img/app-labour.jpg",
+    cta: "Book Labourers",
+    points: ["Trusted, verified profiles", "Fair & transparent daily rates", "Find workers near your farm", "Quick booking in minutes"],
+    color: "from-emerald-500 to-green-700",
+  },
+  {
+    id: "doctor",
+    name: "Farm Doctors",
+    marathi: "डॉक्टर आणि पशुवैद्य",
+    tagline: "Healthy livestock. Prosperous farming.",
+    desc: "Animal sick? Crop in trouble? Book a nearby veterinary or crop doctor — phone numbers are shared only after they accept.",
+    banner: "/img/banner-doctor.png",
+    phone: "/img/app-doctor.jpg",
+    cta: "Book a Doctor",
+    points: ["Veterinary consultation", "Vaccination support", "Animal health care", "Nearest clinics on the map"],
+    color: "from-teal-500 to-emerald-700",
+  },
+  {
+    id: "machinery",
+    name: "Machinery",
+    marathi: "यंत्रसामग्री भाडे",
+    tagline: "Modern equipment. Better farming.",
+    desc: "Rent tractors, rotavators, combine harvesters and JCBs from owners around you — pay only for the hours you use.",
+    banner: "/img/banner-machinery.png",
+    phone: "",
+    cta: "Book Machinery",
+    points: ["Tractor rental", "Rotavator & other tools", "Combine harvester", "JCB & more"],
+    color: "from-lime-500 to-green-600",
+  },
+  {
+    id: "nursery",
+    name: "Nursery",
+    marathi: "रोपवाटिका",
+    tagline: "Healthy plants. Greener tomorrow.",
+    desc: "Fruit, flower and vegetable saplings from trusted nurseries near you — delivered home, with cash on delivery.",
+    banner: "/img/banner-nursery.png",
+    phone: "/img/app-nursery.jpg",
+    cta: "Explore Nursery",
+    points: ["Wide range of plants", "Quality assured", "Free delivery above ₹500", "Expert advice"],
+    color: "from-green-500 to-emerald-800",
+  },
+] as const;
+
+export const faqs = [
+  { q: "Is KhetiMaster free for farmers?", a: "Yes. Browsing, searching and booking is free for farmers. You only pay the service provider's rate — labour, doctor, machinery owner or nursery — directly and transparently." },
+  { q: "How does voice booking work?", a: "Tap the microphone, say what you need in Marathi — for example “उद्या ५ मजूर हवेत” — and KhetiMaster understands it and creates the booking request for you." },
+  { q: "When do I get the provider's phone number?", a: "Phone numbers are shared only after the provider accepts your request. This keeps both sides safe and free from spam calls." },
+  { q: "How do I join as a worker, doctor, machinery owner or nursery?", a: "Open the app, choose “Register as a worker / doctor / nursery” and fill in your skills and location. Your profile goes live after a quick verification." },
+  { q: "Which languages and areas are supported?", a: "The app works in Marathi and English today, starting in Maharashtra, with more languages and regions being added." },
+  { q: "Can I pay cash on delivery for plants?", a: "Yes. Nursery orders support Cash on Delivery, and delivery is free on orders above ₹500." },
+];
