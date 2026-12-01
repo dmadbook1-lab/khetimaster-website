@@ -4,7 +4,7 @@ import { motion, useInView, useMotionValue, useSpring } from "framer-motion";
 import { useEffect, useRef } from "react";
 
 export function Logo({ light = false, size = "md" }: { light?: boolean; size?: "md" | "lg" }) {
-  const h = size === "lg" ? 64 : 46;
+  const h = size === "lg" ? 64 : 52;
   return (
     <span className={`inline-flex items-center transition-all ${light ? "rounded-full bg-white px-4 py-1.5 shadow-lg" : ""}`}>
       <Image src="/logo.png" alt="KhetiMaster — खेती का स्मार्ट साथी" width={570} height={189} style={{ height: h, width: "auto" }} priority />

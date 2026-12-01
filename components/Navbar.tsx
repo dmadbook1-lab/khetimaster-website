@@ -29,15 +29,15 @@ export default function Navbar() {
       className="fixed inset-x-0 top-0 z-50 px-3 pt-3 sm:px-6"
     >
       <nav
-        className={`mx-auto flex max-w-6xl items-center justify-between rounded-full px-4 py-2.5 transition-all duration-500 sm:px-6 ${
-          scrolled ? "bg-white/80 shadow-[0_10px_40px_-10px_rgba(5,46,28,.25)] ring-1 ring-black/5 backdrop-blur-xl" : "bg-white/10 ring-1 ring-white/20 backdrop-blur-md"
+        className={`mx-auto flex max-w-6xl items-center justify-between rounded-full bg-white/95 py-2 pl-5 pr-2.5 ring-1 ring-black/5 backdrop-blur-xl transition-all duration-500 sm:pl-7 ${
+          scrolled ? "shadow-[0_10px_40px_-10px_rgba(5,46,28,.3)]" : "shadow-[0_20px_50px_-15px_rgba(0,0,0,.35)]"
         }`}
       >
-        <a href="#top"><Logo light={!scrolled} /></a>
+        <a href="#top" aria-label="KhetiMaster home" className="flex items-center transition-transform hover:scale-[1.03]"><Logo /></a>
         <ul className="hidden items-center gap-1 md:flex">
           {links.map((l) => (
             <li key={l.href}>
-              <a href={l.href} className={`rounded-full px-4 py-2 text-sm font-semibold transition hover:bg-fresh/15 ${scrolled ? "text-pine" : "text-white"}`}>
+              <a href={l.href} className="rounded-full px-4 py-2 text-sm font-semibold text-pine transition hover:bg-fresh/15">
                 {l.label}
               </a>
             </li>
@@ -47,7 +47,7 @@ export default function Navbar() {
           <a href="#download" className="hidden items-center gap-2 rounded-full bg-gradient-to-r from-fresh to-leaf px-5 py-2.5 text-sm font-bold text-white shadow-lg shadow-green-600/30 transition hover:scale-105 sm:inline-flex">
             <Download size={16} /> Get the App
           </a>
-          <button aria-label="Menu" onClick={() => setOpen(!open)} className={`grid h-10 w-10 place-items-center rounded-full md:hidden ${scrolled ? "text-pine" : "text-white"}`}>
+          <button aria-label="Menu" onClick={() => setOpen(!open)} className="grid h-10 w-10 place-items-center rounded-full text-pine md:hidden">
             {open ? <X /> : <Menu />}
           </button>
         </div>
